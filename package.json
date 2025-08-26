@@ -1,0 +1,37 @@
+{
+  "name": "ai-sendgrid",
+  "version": "1.0.0",
+  "description": "Ứng dụng Node.js TypeScript để kiểm tra gửi mail bằng SendGrid, Brevo và MailerSend",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "sendgrid",
+    "brevo",
+    "mailersend",
+    "email",
+    "typescript",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@getbrevo/brevo": "^2.1.1",
+    "@sendgrid/mail": "^8.1.1",
+    "@types/swagger-ui-express": "^4.1.8",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "mailersend": "^2.6.0",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.3.2"
+  }
+}
